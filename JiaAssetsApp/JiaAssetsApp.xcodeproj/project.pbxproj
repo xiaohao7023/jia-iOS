@@ -1,0 +1,744 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		131E41078991D6EAC361AB79 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F68F41AD980446F8DEA6B134 /* SettingsView.swift */; };
+		2A262B7AD3383BB2ED76BB89 /* Views/SupportSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0510F76239A8D22AE7845A8 /* Views/SupportSheetView.swift */; };
+		722DB72BFBA0493A91A8FFD5 /* Views/SubscriptionTipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 722DB72BFBA0493A91A8FFD6 /* Views/SubscriptionTipView.swift */; };
+		2A804EB5B021EB491B215148 /* GuideIntroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D68443D92F617C4B2E9F9BD /* GuideIntroView.swift */; };
+		36304F8C976D5E69BDADC9C1 /* CelebrateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DF248A09C0A9359928E6DC5 /* CelebrateView.swift */; };
+		3CF04649B403F7C30358C3DD /* SettingsDrawerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 856F4CDAB34378FDCB97CC2E /* SettingsDrawerView.swift */; };
+		4042A5E957664B358C45A498 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047AF3D4157B4664B09DFD59 /* AboutView.swift */; };
+		625B80C50217E1B57B3E14A1 /* JiaAssetsApp/Utils/NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0041690C897808F48020C907 /* JiaAssetsApp/Utils/NotificationManager.swift */; };
+		86F74EAA9DF4E0E18659F0AA /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64FA4F6682D0AF27C8BA0684 /* DesignTokens.swift */; };
+		98AF7E11BA1C24EE8EBE8EDF /* Views/SubscriptionManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94068634E3C3332F3C57144B /* Views/SubscriptionManagementView.swift */; };
+		A6508CF12F713F960021BEFE /* EditAssetSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CEE2F713F960021BEFE /* EditAssetSheet.swift */; };
+		A6508CF22F713F960021BEFE /* Charts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CEA2F713F960021BEFE /* Charts.swift */; };
+		A6508CF32F713F960021BEFE /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CE72F713F960021BEFE /* Store.swift */; };
+		A6508CF42F713F960021BEFE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CEC2F713F960021BEFE /* ContentView.swift */; };
+		A6508CF52F713F960021BEFE /* EditAssetModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CED2F713F960021BEFE /* EditAssetModal.swift */; };
+		A6508CF62F713F960021BEFE /* JiaAssetsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CE52F713F960021BEFE /* JiaAssetsApp.swift */; };
+		A6508CF72F713F960021BEFE /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CEB2F713F960021BEFE /* Components.swift */; };
+		A6508CF82F713F960021BEFE /* Modals.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CEF2F713F960021BEFE /* Modals.swift */; };
+		A6508CF92F713F960021BEFE /* AddAssetModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CE82F713F960021BEFE /* AddAssetModal.swift */; };
+		A6508CFA2F713F960021BEFE /* AddAssetSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CE92F713F960021BEFE /* AddAssetSheet.swift */; };
+		A6508CFB2F713F960021BEFE /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CE62F713F960021BEFE /* Models.swift */; };
+		A6508CFC2F713F960021BEFE /* EditAssetSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CEE2F713F960021BEFE /* EditAssetSheet.swift */; };
+		A6508CFD2F713F960021BEFE /* Charts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CEA2F713F960021BEFE /* Charts.swift */; };
+		A6508CFE2F713F960021BEFE /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CE72F713F960021BEFE /* Store.swift */; };
+		A6508CFF2F713F960021BEFE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CEC2F713F960021BEFE /* ContentView.swift */; };
+		A6508D002F713F960021BEFE /* EditAssetModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CED2F713F960021BEFE /* EditAssetModal.swift */; };
+		A6508D012F713F960021BEFE /* JiaAssetsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CE52F713F960021BEFE /* JiaAssetsApp.swift */; };
+		A6508D022F713F960021BEFE /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CEB2F713F960021BEFE /* Components.swift */; };
+		A6508D032F713F960021BEFE /* Modals.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CEF2F713F960021BEFE /* Modals.swift */; };
+		A6508D042F713F960021BEFE /* AddAssetModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CE82F713F960021BEFE /* AddAssetModal.swift */; };
+		A6508D052F713F960021BEFE /* AddAssetSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CE92F713F960021BEFE /* AddAssetSheet.swift */; };
+		A6508D062F713F960021BEFE /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6508CE62F713F960021BEFE /* Models.swift */; };
+		ACDA04B43A054E4C88594934 /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FABC0FA0E6447EC93DB9C1A /* PrivacyPolicyView.swift */; };
+		9D47E6F895F84DC8A869CBFB /* TermsOfServiceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73AE86F471E14A6EAECAB05F /* TermsOfServiceView.swift */; };
+
+		BC29A89C839348388034D776 /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FABC0FA0E6447EC93DB9C1A /* PrivacyPolicyView.swift */; };
+		C420490BB6EA57B207187025 /* TrendPointModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9894C3BA558B19BE23422C7 /* TrendPointModal.swift */; };
+		E2C0BF8C20924C85B8A8F522 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047AF3D4157B4664B09DFD59 /* AboutView.swift */; };
+		EA00406E94892153289D32EC /* CheckupFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93234C14862DCABBA41CB26C /* CheckupFlowView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A657F9B02F71390000CDC689 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A657F99A2F7138FF00CDC689 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A657F9A12F7138FF00CDC689;
+			remoteInfo = JiaAssetsApp;
+		};
+		A657F9BA2F71390000CDC689 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A657F99A2F7138FF00CDC689 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A657F9A12F7138FF00CDC689;
+			remoteInfo = JiaAssetsApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0041690C897808F48020C907 /* JiaAssetsApp/Utils/NotificationManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JiaAssetsApp/Utils/NotificationManager.swift; sourceTree = SOURCE_ROOT; };
+		047AF3D4157B4664B09DFD59 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		33E283A25F542AE17174E308 /* JiaAssetsApp/Utils/IAPManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JiaAssetsApp/Utils/IAPManager.swift; sourceTree = SOURCE_ROOT; };
+		4D68443D92F617C4B2E9F9BD /* GuideIntroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GuideIntroView.swift; path = Views/GuideIntroView.swift; sourceTree = SOURCE_ROOT; };
+		64FA4F6682D0AF27C8BA0684 /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = SOURCE_ROOT; };
+		6FABC0FA0E6447EC93DB9C1A /* PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		73AE86F471E14A6EAECAB05F /* TermsOfServiceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TermsOfServiceView.swift; sourceTree = "<group>"; };
+		856F4CDAB34378FDCB97CC2E /* SettingsDrawerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsDrawerView.swift; path = Views/SettingsDrawerView.swift; sourceTree = SOURCE_ROOT; };
+		875615CB9BC88EEE19CB3537 /* JiaAssetsApp/Utils/Localization.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JiaAssetsApp/Utils/Localization.swift; sourceTree = SOURCE_ROOT; };
+		93234C14862DCABBA41CB26C /* CheckupFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CheckupFlowView.swift; path = Views/CheckupFlowView.swift; sourceTree = SOURCE_ROOT; };
+		94068634E3C3332F3C57144B /* Views/SubscriptionManagementView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Views/SubscriptionManagementView.swift; sourceTree = SOURCE_ROOT; };
+		9DF248A09C0A9359928E6DC5 /* CelebrateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CelebrateView.swift; path = Views/CelebrateView.swift; sourceTree = SOURCE_ROOT; };
+		A6508CE52F713F960021BEFE /* JiaAssetsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JiaAssetsApp.swift; sourceTree = "<group>"; };
+		A6508CE62F713F960021BEFE /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A6508CE72F713F960021BEFE /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		A6508CE82F713F960021BEFE /* AddAssetModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddAssetModal.swift; sourceTree = "<group>"; };
+		A6508CE92F713F960021BEFE /* AddAssetSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddAssetSheet.swift; sourceTree = "<group>"; };
+		A6508CEA2F713F960021BEFE /* Charts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Charts.swift; sourceTree = "<group>"; };
+		A6508CEB2F713F960021BEFE /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		A6508CEC2F713F960021BEFE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A6508CED2F713F960021BEFE /* EditAssetModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditAssetModal.swift; sourceTree = "<group>"; };
+		A6508CEE2F713F960021BEFE /* EditAssetSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditAssetSheet.swift; sourceTree = "<group>"; };
+		A6508CEF2F713F960021BEFE /* Modals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modals.swift; sourceTree = "<group>"; };
+		A657F9A22F7138FF00CDC689 /* JiaAssetsApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JiaAssetsApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A657F9AF2F71390000CDC689 /* JiaAssetsAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JiaAssetsAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A657F9B92F71390000CDC689 /* JiaAssetsAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JiaAssetsAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0510F76239A8D22AE7845A8 /* Views/SupportSheetView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Views/SupportSheetView.swift; sourceTree = SOURCE_ROOT; };
+		722DB72BFBA0493A91A8FFD6 /* Views/SubscriptionTipView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Views/SubscriptionTipView.swift; sourceTree = SOURCE_ROOT; };
+		C9894C3BA558B19BE23422C7 /* TrendPointModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TrendPointModal.swift; path = Views/TrendPointModal.swift; sourceTree = SOURCE_ROOT; };
+		CECC7B1FAFC7C72E1F384B9B /* JiaAssetsApp/Utils/CurrencyManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JiaAssetsApp/Utils/CurrencyManager.swift; sourceTree = SOURCE_ROOT; };
+		F68F41AD980446F8DEA6B134 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = Views/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A657F9A42F7138FF00CDC689 /* JiaAssetsApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JiaAssetsApp;
+			sourceTree = "<group>";
+		};
+		A657F9B22F71390000CDC689 /* JiaAssetsAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JiaAssetsAppTests;
+			sourceTree = "<group>";
+		};
+		A657F9BC2F71390000CDC689 /* JiaAssetsAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JiaAssetsAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A657F99F2F7138FF00CDC689 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A657F9AC2F71390000CDC689 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A657F9B62F71390000CDC689 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A6508CF02F713F960021BEFE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A6508CE82F713F960021BEFE /* AddAssetModal.swift */,
+				A6508CE92F713F960021BEFE /* AddAssetSheet.swift */,
+				A6508CEA2F713F960021BEFE /* Charts.swift */,
+				A6508CEB2F713F960021BEFE /* Components.swift */,
+				A6508CEC2F713F960021BEFE /* ContentView.swift */,
+				A6508CED2F713F960021BEFE /* EditAssetModal.swift */,
+				A6508CEE2F713F960021BEFE /* EditAssetSheet.swift */,
+				A6508CEF2F713F960021BEFE /* Modals.swift */,
+				047AF3D4157B4664B09DFD59 /* AboutView.swift */,
+				6FABC0FA0E6447EC93DB9C1A /* PrivacyPolicyView.swift */,
+				73AE86F471E14A6EAECAB05F /* TermsOfServiceView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A657F9992F7138FF00CDC689 = {
+			isa = PBXGroup;
+			children = (
+				A657F9A42F7138FF00CDC689 /* JiaAssetsApp */,
+				A657F9B22F71390000CDC689 /* JiaAssetsAppTests */,
+				A657F9BC2F71390000CDC689 /* JiaAssetsAppUITests */,
+				A657F9A32F7138FF00CDC689 /* Products */,
+				A6508CE52F713F960021BEFE /* JiaAssetsApp.swift */,
+				A6508CE62F713F960021BEFE /* Models.swift */,
+				A6508CE72F713F960021BEFE /* Store.swift */,
+				A6508CF02F713F960021BEFE /* Views */,
+				64FA4F6682D0AF27C8BA0684 /* DesignTokens.swift */,
+				9DF248A09C0A9359928E6DC5 /* CelebrateView.swift */,
+				C9894C3BA558B19BE23422C7 /* TrendPointModal.swift */,
+				856F4CDAB34378FDCB97CC2E /* SettingsDrawerView.swift */,
+				4D68443D92F617C4B2E9F9BD /* GuideIntroView.swift */,
+				93234C14862DCABBA41CB26C /* CheckupFlowView.swift */,
+				F68F41AD980446F8DEA6B134 /* SettingsView.swift */,
+				CECC7B1FAFC7C72E1F384B9B /* JiaAssetsApp/Utils/CurrencyManager.swift */,
+				33E283A25F542AE17174E308 /* JiaAssetsApp/Utils/IAPManager.swift */,
+				875615CB9BC88EEE19CB3537 /* JiaAssetsApp/Utils/Localization.swift */,
+				94068634E3C3332F3C57144B /* Views/SubscriptionManagementView.swift */,
+				B0510F76239A8D22AE7845A8 /* Views/SupportSheetView.swift */,
+				0041690C897808F48020C907 /* JiaAssetsApp/Utils/NotificationManager.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		A657F9A32F7138FF00CDC689 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A657F9A22F7138FF00CDC689 /* JiaAssetsApp.app */,
+				A657F9AF2F71390000CDC689 /* JiaAssetsAppTests.xctest */,
+				A657F9B92F71390000CDC689 /* JiaAssetsAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A657F9A12F7138FF00CDC689 /* JiaAssetsApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A657F9C32F71390000CDC689 /* Build configuration list for PBXNativeTarget "JiaAssetsApp" */;
+			buildPhases = (
+				A657F99E2F7138FF00CDC689 /* Sources */,
+				A657F99F2F7138FF00CDC689 /* Frameworks */,
+				A657F9A02F7138FF00CDC689 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A657F9A42F7138FF00CDC689 /* JiaAssetsApp */,
+			);
+			name = JiaAssetsApp;
+			productName = JiaAssetsApp;
+			productReference = A657F9A22F7138FF00CDC689 /* JiaAssetsApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A657F9AE2F71390000CDC689 /* JiaAssetsAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A657F9C62F71390000CDC689 /* Build configuration list for PBXNativeTarget "JiaAssetsAppTests" */;
+			buildPhases = (
+				A657F9AB2F71390000CDC689 /* Sources */,
+				A657F9AC2F71390000CDC689 /* Frameworks */,
+				A657F9AD2F71390000CDC689 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A657F9B12F71390000CDC689 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A657F9B22F71390000CDC689 /* JiaAssetsAppTests */,
+			);
+			name = JiaAssetsAppTests;
+			productName = JiaAssetsAppTests;
+			productReference = A657F9AF2F71390000CDC689 /* JiaAssetsAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A657F9B82F71390000CDC689 /* JiaAssetsAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A657F9C92F71390000CDC689 /* Build configuration list for PBXNativeTarget "JiaAssetsAppUITests" */;
+			buildPhases = (
+				A657F9B52F71390000CDC689 /* Sources */,
+				A657F9B62F71390000CDC689 /* Frameworks */,
+				A657F9B72F71390000CDC689 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A657F9BB2F71390000CDC689 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A657F9BC2F71390000CDC689 /* JiaAssetsAppUITests */,
+			);
+			name = JiaAssetsAppUITests;
+			productName = JiaAssetsAppUITests;
+			productReference = A657F9B92F71390000CDC689 /* JiaAssetsAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A657F99A2F7138FF00CDC689 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					A657F9A12F7138FF00CDC689 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					A657F9AE2F71390000CDC689 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = A657F9A12F7138FF00CDC689;
+					};
+					A657F9B82F71390000CDC689 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = A657F9A12F7138FF00CDC689;
+					};
+				};
+			};
+			buildConfigurationList = A657F99D2F7138FF00CDC689 /* Build configuration list for PBXProject "JiaAssetsApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = A657F9992F7138FF00CDC689;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A657F9A32F7138FF00CDC689 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A657F9A12F7138FF00CDC689 /* JiaAssetsApp */,
+				A657F9AE2F71390000CDC689 /* JiaAssetsAppTests */,
+				A657F9B82F71390000CDC689 /* JiaAssetsAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A657F9A02F7138FF00CDC689 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A657F9AD2F71390000CDC689 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A657F9B72F71390000CDC689 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A657F99E2F7138FF00CDC689 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6508CFC2F713F960021BEFE /* EditAssetSheet.swift in Sources */,
+				A6508CFD2F713F960021BEFE /* Charts.swift in Sources */,
+				A6508CFE2F713F960021BEFE /* Store.swift in Sources */,
+				A6508CFF2F713F960021BEFE /* ContentView.swift in Sources */,
+				A6508D002F713F960021BEFE /* EditAssetModal.swift in Sources */,
+				A6508D012F713F960021BEFE /* JiaAssetsApp.swift in Sources */,
+				A6508D022F713F960021BEFE /* Components.swift in Sources */,
+				A6508D032F713F960021BEFE /* Modals.swift in Sources */,
+				A6508D042F713F960021BEFE /* AddAssetModal.swift in Sources */,
+				A6508D052F713F960021BEFE /* AddAssetSheet.swift in Sources */,
+				A6508D062F713F960021BEFE /* Models.swift in Sources */,
+				E2C0BF8C20924C85B8A8F522 /* AboutView.swift in Sources */,
+				ACDA04B43A054E4C88594934 /* PrivacyPolicyView.swift in Sources */,
+				9D47E6F895F84DC8A869CBFB /* TermsOfServiceView.swift in Sources */,
+				86F74EAA9DF4E0E18659F0AA /* DesignTokens.swift in Sources */,
+				36304F8C976D5E69BDADC9C1 /* CelebrateView.swift in Sources */,
+				C420490BB6EA57B207187025 /* TrendPointModal.swift in Sources */,
+				3CF04649B403F7C30358C3DD /* SettingsDrawerView.swift in Sources */,
+				2A804EB5B021EB491B215148 /* GuideIntroView.swift in Sources */,
+				EA00406E94892153289D32EC /* CheckupFlowView.swift in Sources */,
+				131E41078991D6EAC361AB79 /* SettingsView.swift in Sources */,
+				98AF7E11BA1C24EE8EBE8EDF /* Views/SubscriptionManagementView.swift in Sources */,
+				2A262B7AD3383BB2ED76BB89 /* Views/SupportSheetView.swift in Sources */,
+				722DB72BFBA0493A91A8FFD5 /* Views/SubscriptionTipView.swift in Sources */,
+				625B80C50217E1B57B3E14A1 /* JiaAssetsApp/Utils/NotificationManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A657F9AB2F71390000CDC689 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6508CF12F713F960021BEFE /* EditAssetSheet.swift in Sources */,
+				9D47E6F895F84DC8A869CBFB /* TermsOfServiceView.swift in Sources */,
+				A6508CF22F713F960021BEFE /* Charts.swift in Sources */,
+				A6508CF32F713F960021BEFE /* Store.swift in Sources */,
+				A6508CF42F713F960021BEFE /* ContentView.swift in Sources */,
+				A6508CF52F713F960021BEFE /* EditAssetModal.swift in Sources */,
+				A6508CF62F713F960021BEFE /* JiaAssetsApp.swift in Sources */,
+				A6508CF72F713F960021BEFE /* Components.swift in Sources */,
+				A6508CF82F713F960021BEFE /* Modals.swift in Sources */,
+				A6508CF92F713F960021BEFE /* AddAssetModal.swift in Sources */,
+				A6508CFA2F713F960021BEFE /* AddAssetSheet.swift in Sources */,
+				A6508CFB2F713F960021BEFE /* Models.swift in Sources */,
+				4042A5E957664B358C45A498 /* AboutView.swift in Sources */,
+				BC29A89C839348388034D776 /* PrivacyPolicyView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A657F9B52F71390000CDC689 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A657F9B12F71390000CDC689 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A657F9A12F7138FF00CDC689 /* JiaAssetsApp */;
+			targetProxy = A657F9B02F71390000CDC689 /* PBXContainerItemProxy */;
+		};
+		A657F9BB2F71390000CDC689 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A657F9A12F7138FF00CDC689 /* JiaAssetsApp */;
+			targetProxy = A657F9BA2F71390000CDC689 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A657F9C12F71390000CDC689 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A657F9C22F71390000CDC689 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A657F9C42F71390000CDC689 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G7RA2PAX7U;
+			ENABLE_PREVIEWS = YES;
+			GENERATE_INFOPLIST_FILE = YES;
+			INFOPLIST_KEY_CFBundleDisplayName = "HomeWorth: Net Worth Tracker";
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			LD_RUNPATH_SEARCH_PATHS = (
+				"$(inherited)",
+				"@executable_path/Frameworks",
+			);
+			LIBRARY_SEARCH_PATHS = (
+				"$(SRCROOT)/",
+				"$(SRCROOT)/Views",
+			);
+			MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.wealthkeeper;
+			PRODUCT_NAME = "HomeWorth";
+			STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A657F9C52F71390000CDC689 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G7RA2PAX7U;
+			ENABLE_PREVIEWS = YES;
+			GENERATE_INFOPLIST_FILE = YES;
+			INFOPLIST_KEY_CFBundleDisplayName = "HomeWorth: Net Worth Tracker";
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			LD_RUNPATH_SEARCH_PATHS = (
+				"$(inherited)",
+				"@executable_path/Frameworks",
+			);
+			LIBRARY_SEARCH_PATHS = (
+				"$(SRCROOT)/",
+				"$(SRCROOT)/Views",
+			);
+			MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.wealthkeeper;
+			PRODUCT_NAME = "HomeWorth";
+			STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A657F9C72F71390000CDC689 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LIBRARY_SEARCH_PATHS = (
+					"$(SRCROOT)/",
+					"$(SRCROOT)/Views",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiaohao.jiaassets.tests;
+				PRODUCT_NAME = "HomeWorth";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JiaAssetsApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JiaAssetsApp";
+			};
+			name = Debug;
+		};
+		A657F9C82F71390000CDC689 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LIBRARY_SEARCH_PATHS = (
+					"$(SRCROOT)/",
+					"$(SRCROOT)/Views",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiaohao.jiaassets.tests;
+				PRODUCT_NAME = "HomeWorth";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JiaAssetsApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JiaAssetsApp";
+			};
+			name = Release;
+		};
+		A657F9CA2F71390000CDC689 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LIBRARY_SEARCH_PATHS = (
+					"$(SRCROOT)/",
+					"$(SRCROOT)/Views",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiaohao.jiaassets.uitests;
+				PRODUCT_NAME = "HomeWorth";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = JiaAssetsApp;
+			};
+			name = Debug;
+		};
+		A657F9CB2F71390000CDC689 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LIBRARY_SEARCH_PATHS = (
+					"$(SRCROOT)/",
+					"$(SRCROOT)/Views",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xiaohao.jiaassets.uitests;
+				PRODUCT_NAME = "HomeWorth";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = JiaAssetsApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A657F99D2F7138FF00CDC689 /* Build configuration list for PBXProject "JiaAssetsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A657F9C12F71390000CDC689 /* Debug */,
+				A657F9C22F71390000CDC689 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A657F9C32F71390000CDC689 /* Build configuration list for PBXNativeTarget "JiaAssetsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A657F9C42F71390000CDC689 /* Debug */,
+				A657F9C52F71390000CDC689 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A657F9C62F71390000CDC689 /* Build configuration list for PBXNativeTarget "JiaAssetsAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A657F9C72F71390000CDC689 /* Debug */,
+				A657F9C82F71390000CDC689 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A657F9C92F71390000CDC689 /* Build configuration list for PBXNativeTarget "JiaAssetsAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A657F9CA2F71390000CDC689 /* Debug */,
+				A657F9CB2F71390000CDC689 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A657F99A2F7138FF00CDC689 /* Project object */;
+}

@@ -1,0 +1,348 @@
+/* 
+  Localizable.strings
+  家财本 - 简体中文
+*/
+
+// MARK: - Common
+"common.save" = "保存";
+"common.cancel" = "取消";
+"common.delete" = "删除";
+"common.close" = "关闭";
+"common.confirm" = "确认";
+"common.done" = "完成";
+"common.edit" = "编辑";
+"common.add" = "添加";
+"common.settings" = "设置";
+"common.next" = "下一题";
+"common.skip" = "跳过";
+"common.selected" = "已选中";
+"common.tap_to_select" = "点击切换";
+"common.start" = "开始";
+"common.loading" = "加载中";
+"common.error" = "错误";
+"common.success" = "成功";
+
+// MARK: - Home
+"home.total_assets" = "家庭资产总额";
+"home.record_days" = "已坚持记录 %d 天";
+"home.record_days_empty" = "开始积累财富";
+"home.local_storage" = "数据本地存储，更安心";
+"home.add_asset" = "+ 更新本周资产";
+"home.update_asset" = "更新资产";
+"home.categories" = "资产构成";
+"home.donate" = "赞赏作者";
+"home.no_data" = "暂无分布数据";
+
+// MARK: - Category
+"category.cash" = "现金流";
+"category.fixed" = "固定资产";
+"category.investment" = "投资理财";
+"category.debt" = "负债";
+"category.percentage_format" = "%@（%d%%）";
+
+// MARK: - Chart
+"chart.trend" = "资产趋势";
+"chart.composition" = "资产构成";
+"chart.all" = "全部";
+"chart.no_distribution_data" = "暂无分布数据";
+"chart.simulated_data" = "示例数据";
+"chart.now" = "当下";
+"chart.future" = "未来";
+
+// MARK: - Asset
+"asset.name" = "资产名称";
+"asset.amount" = "金额";
+"asset.current_amount" = "当前金额";
+"asset.update_to" = "调整为";
+"asset.notes" = "备注";
+"asset.add_title" = "添加资产";
+"asset.edit_title" = "编辑资产";
+"asset.type" = "资产类型";
+"asset.subtype" = "子分类";
+"asset.history" = "修改记录";
+"asset.no_history" = "暂无记录";
+"asset.created" = "创建资产";
+"asset.updated" = "更新为";
+"asset.updated_at" = "更新于 %@";
+"asset.delete_confirm" = "确认删除该资产吗？";
+"asset.enter_amount" = "输入具体金额";
+"asset.enter_name" = "输入名称方便记忆";
+"asset.unnamed" = "未命名资产";
+"asset.add_first" = "暂无资产，点击添加";
+
+// MARK: - Settings
+"settings.title" = "设置";
+"settings.show_amount" = "资产显示/隐藏";
+"settings.show_amount_on" = "当前为显示状态";
+"settings.show_amount_off" = "当前为隐藏状态";
+"settings.checkup" = "资产体检";
+"settings.checkup_subtitle" = "2 分钟了解家庭资产健康度";
+"settings.guide" = "引导页";
+"settings.guide_subtitle" = "重新认识你的家庭财富";
+"settings.data_management" = "数据管理";
+"settings.export_backup" = "导出备份文件";
+"settings.export_backup_subtitle" = "备份你的家庭资产记录";
+"settings.import_backup" = "导入备份文件";
+"settings.import_backup_subtitle" = "恢复之前的资产记录";
+"settings.language" = "语言";
+"settings.language_subtitle" = "选择您偏好的语言";
+"settings.currency" = "币种";
+"settings.currency_subtitle" = "选择您偏好的币种";
+"settings.delete_all_data" = "删除所有数据";
+"settings.delete_all_data_subtitle" = "永久清除本地所有数据";
+"settings.privacy_policy" = "隐私政策";
+"settings.about" = "关于";
+"settings.info" = "信息";
+
+// MARK: - Language
+"language.title" = "选择语言";
+"language.chinese" = "简体中文";
+"language.english" = "English";
+
+// MARK: - Guide
+
+// MARK: - Checkup
+"checkup.title" = "资产体检";
+"checkup.welcome_title" = "2 分钟资产体检";
+"checkup.welcome_desc" = "不用记流水账。只需几步估算，快速了解你家资产的健康度。";
+"checkup.start" = "开始 2 分钟体检";
+"checkup.skip" = "先跳过，直接记录";
+"checkup.progress_format" = "%d/%d";
+"checkup.slider_hint" = "拖动滑尺估算，更接近你的真实情况";
+"checkup.next" = "下一题";
+"checkup.use_local_data" = "使用本地数据进行评估";
+"checkup.report_title" = "你家资产的「体检报告」";
+"checkup.current_status" = "当前资产情况";
+"checkup.asset_structure" = "资产结构估算";
+"checkup.next_steps" = "养成习惯，从记录开始";
+"checkup.start_recording" = "开始记录真实资产";
+"checkup.view_demo" = "先看看示例";
+"checkup.subscribe_trial_title" = "开启追踪 — 7 天免费试用";
+"checkup.subscribe_trial_subtitle" = "%@/年";
+"checkup.start_recording_free" = "直接开始记录";
+"checkup.total_assets" = "总资产估算";
+"checkup.total_debt" = "总负债";
+"checkup.net_assets" = "净资产";
+"checkup.debt_ratio" = "负债率";
+"checkup.bridge_title" = "在家财本持续追踪";
+"checkup.bridge_balanced" = "你的净资产为 %@%@。每周更新，看趋势变化。";
+"checkup.bridge_conservative" = "你的资产很稳定。每周记录，寻找增长机会。";
+"checkup.bridge_growth" = "持续关注你的投资组合。每周更新，掌控财富走向。";
+"checkup.bridge_tight" = "每周记录现金流，逐步改善你的储备金。";
+"checkup.bridge_pressure" = "每周监控还款进度，一步步建立净资产。";
+
+// Checkup Questions
+"checkup.question_cash" = "你的家庭活期存款、货币基金等活钱大约在？";
+"checkup.question_invest" = "你的股票、基金、银行理财等投资，当前市值大约？";
+"checkup.question_fixed" = "你的自住房产，当前市场估值大约？";
+"checkup.question_debt" = "你的房贷、车贷等未还清的负债总额大约？";
+
+// MARK: - Checkup Options
+"checkup_option.fixed_none" = "无或暂不计算";
+"checkup_option.fixed_low" = "300万以下";
+"checkup_option.fixed_mid" = "300-800万";
+"checkup_option.fixed_high" = "800万以上";
+"checkup_option.debt_none" = "无负债";
+"checkup_option.debt_low" = "100万以下";
+"checkup_option.debt_mid" = "100-300万";
+"checkup_option.debt_high" = "300万以上";
+
+// MARK: - Checkup Styles
+"checkup_style.pressure_label" = "当前家庭资产处于承压状态";
+"checkup_style.pressure_desc" = "负债对整体结构的影响已经比较明显。";
+"checkup_style.tight_label" = "当前家庭资产流动性偏紧";
+"checkup_style.tight_desc" = "债务和日常开销对现金缓冲提出了更高要求。";
+"checkup_style.conservative_label" = "当前家庭资产偏保守";
+"checkup_style.conservative_desc" = "安全感很强，但资金利用率还有提升空间。";
+"checkup_style.growth_label" = "当前家庭资产偏增长型";
+"checkup_style.growth_desc" = "增值潜力不错，但也要留够抵御波动的缓冲。";
+"checkup_style.balanced_label" = "当前家庭资产较稳健均衡";
+"checkup_style.balanced_desc" = "整体结构相对平衡，抗风险能力已经不错了。";
+
+// MARK: - Checkup Summary
+"checkup_summary.pressure" = "你的资产基础不差，但负债让你现在更需要先稳住。";
+"checkup_summary.tight" = "你整体不差，但现金流偏紧，抗波动空间还不够。";
+"checkup_summary.conservative" = "你很安全，但你的钱还没有真正开始替你工作。";
+"checkup_summary.growth" = "你很会追求增值，但也要留够应对波动的缓冲。";
+"checkup_summary.balanced" = "你的家庭资产结构已经很像一个成熟账户了。";
+"checkup_summary.balanced_no_invest" = "你已经很稳了，下一步是让资产开始慢慢长大。";
+
+// MARK: - Checkup Insight
+"checkup_insight.pressure" = "注意：你的负债水平较高，当前优先级应该是先降低财务压力。";
+"checkup_insight.tight" = "你的财务流动性偏紧，债务和日常开销都在挤压现金缓冲。";
+"checkup_insight.conservative" = "你的资金安全感很强，但大量现金仍停留在低效率状态。";
+"checkup_insight.growth" = "你的资产很有增长潜力，重点是别让波动打乱生活节奏。";
+"checkup_insight.balanced" = "恭喜，你的家庭财务根基很稳健，资产结构比较均衡。";
+"checkup_insight.balanced_no_invest" = "你的资产稳健但成长性不足，下一步可以尝试开启小额增值。";
+
+// MARK: - Checkup Advice
+"checkup_advice.pressure1" = "优先把负债率从 %@%% 往 40%% 以下压。";
+"checkup_advice.pressure2" = "先留出 6 个月生活费作为现金缓冲，再考虑新增投资。";
+"checkup_advice.pressure3" = "未来 3 个月优先处理高利率负债，减轻现金流压力。";
+"checkup_advice.tight1" = "先把活钱储备补到能覆盖 6 个月生活开销。";
+"checkup_advice.tight2" = "在新增投资前，先把现金占比逐步提升到 20%% 以上。";
+"checkup_advice.tight3" = "接下来记录时优先把现金类资产和负债记完整。";
+"checkup_advice.conservative1" = "先保留 6-12 个月生活费，剩余现金再慢慢做配置。";
+"checkup_advice.conservative2" = "未来 3 个月尝试把现金占比从 %@%% 逐步降到 40%%-50%%。";
+"checkup_advice.conservative3" = "优先从低波动、好理解的产品开始，不用一次配太满。";
+"checkup_advice.growth1" = "投资占比已达 %@%%，先确认这些钱都是长期不用的。";
+"checkup_advice.growth2" = "把应急资金单独留出来，避免市场波动影响生活节奏。";
+"checkup_advice.growth3" = "接下来重点不是加仓，而是检查配置是否过度集中。";
+"checkup_advice.balanced1" = "保持现在的结构节奏，优先把记录习惯建立起来。";
+"checkup_advice.balanced2" = "每月固定花 1 分钟更新一次资产，先把趋势跑起来。";
+"checkup_advice.balanced3" = "后续再按记录结果微调配置，比一次性判断更可靠。";
+
+// MARK: - Subtype - Cash
+"subtype.savings_account" = "储蓄账户";
+"subtype.time_deposit" = "定期存款";
+"subtype.digital_wallet" = "电子钱包";
+"subtype.cash" = "现金";
+"subtype.credit_card" = "信用卡";
+"subtype.prepaid" = "预付账户";
+"subtype.receivable" = "应收款项";
+"subtype.other_cash" = "其他";
+
+// MARK: - Subtype - Fixed
+"subtype.primary_home" = "自住房产";
+"subtype.investment_property" = "投资房产";
+"subtype.vehicle" = "车辆";
+"subtype.home_equipment" = "家居设备";
+"subtype.jewelry" = "珠宝首饰";
+"subtype.collectibles" = "收藏品";
+"subtype.production_equipment" = "生产设备";
+"subtype.land_rights" = "土地使用权";
+"subtype.other_fixed" = "其他";
+
+// MARK: - Subtype - Investment
+"subtype.stock" = "股票";
+"subtype.fund" = "基金";
+"subtype.bond" = "债券";
+"subtype.bank_product" = "银行理财";
+"subtype.insurance" = "保险";
+"subtype.crypto" = "数字货币";
+"subtype.trust" = "信托产品";
+"subtype.private_equity" = "私募产品";
+"subtype.precious_metals" = "贵金属";
+"subtype.fx" = "外汇";
+"subtype.other_investment" = "其他";
+
+// MARK: - Subtype - Debt
+"subtype.mortgage" = "房贷";
+"subtype.car_loan" = "车贷";
+"subtype.credit_debt" = "信用卡欠款";
+"subtype.consumer_loan" = "消费贷";
+"subtype.personal_loan" = "个人借款";
+"subtype.other_debt" = "其他";
+
+// MARK: - Unit
+"unit.wan" = "万";
+"unit.yi" = "亿";
+"unit.qianwan" = "千万";
+"unit.baiwan" = "百万";
+"unit.shiwan" = "十万";
+"unit.shi_yi" = "十亿";
+
+/* Checkup Report Additional */
+"checkup.estimate_tip" = "以下结果为估算，仅用于结构分析";
+"checkup.local_estimate_tip" = "以下结果基于你当前本地记录生成";
+
+/* Trend Point Modal */
+"trend.point_title" = "历史记录详情";
+"trend.time" = "时间";
+"trend.category" = "类别";
+"trend.amount" = "金额";
+
+/* About */
+"about.title" = "关于";
+"about.app_name" = "WealthKeeper";
+"about.version" = "版本 %@";
+"about.developer" = "开发者";
+"about.copyright" = "© 2026 WealthKeeper. 保留所有权利.";
+"about.contact" = "联系我们";
+"about.contact_subtitle" = "告诉我们你的使用感受";
+
+/* Subscription */
+"subscription.title" = "每周 2 分钟，掌控家庭财富";
+"subscription.header_title" = "WealthKeeper Pro";
+"subscription.header_subtitle" = "不用每天记账，只需每周 2 分钟管理资产。";
+"subscription.active_title" = "Pro 已激活";
+"subscription.active_short" = "Pro 已激活";
+"subscription.upgrade_short" = "升级 Pro";
+"subscription.in_trial" = "你当前正在免费试用期内。";
+"subscription.renews_on" = "%@ 续订";
+"subscription.unable_to_load" = "无法加载订阅商品。";
+"subscription.restore" = "恢复购买";
+"subscription.manage" = "管理订阅";
+"subscription.manage_hint" = "你可以在 App Store 订阅管理中取消或更改订阅。";
+"subscription.open_app_store" = "打开 App Store";
+"subscription.terms_hint" = "付款将从你的 Apple ID 账户中扣除。订阅将在当前周期结束前至少 24 小时取消的情况下自动续订。";
+"subscription.status_active" = "已激活";
+"subscription.purchase_success_title" = "欢迎加入 Pro";
+"subscription.purchase_success_message" = "你的订阅已激活，畅享全部功能！";
+"subscription.restored_title" = "已恢复";
+"subscription.restored_message" = "你的购买记录已恢复。";
+"settings.subscription" = "订阅";
+"settings.pro_feature_subtitle" = "Pro 功能 — 升级解锁";
+"subscription.period_week" = "每周";
+"subscription.period_days" = "%d 天";
+"subscription.period_month" = "每月";
+"subscription.period_months" = "%d 个月";
+"subscription.period_year" = "每年";
+"subscription.period_years" = "%d 年";
+"subscription.period_unknown" = "订阅";
+
+/* Onboarding Subscription Tip */
+"subscription.tip_title" = "每周 2 分钟，看清家庭财富变化";
+"subscription.tip_cta" = "升级 Pro";
+"subscription.tip_dismiss" = "稍后再说";
+"subscription.trial_hint" = "年订阅享 7 天免费试用，随时可取消。";
+"subscription.best_value_badge" = "最划算";
+"subscription.trial7_days" = "7 天免费试用";
+"subscription.yearly_desc" = "每周 2 分钟，不用每天记账。检查一下，知道自己的财富状况。";
+"subscription.checkup_pro_title" = "每周 2 分钟，养成习惯";
+"subscription.checkup_pro_desc" = "Pro 用户每周收到提醒，花 2 分钟更新资产，养成家庭财富管理习惯。";
+"subscription.benefits_title" = "Pro 会员权益";
+"subscription.benefit_unlimited" = "每周 2 分钟 — 无需每天记账";
+"subscription.benefit_reminders" = "每周提醒，养成资产管理习惯";
+"subscription.benefit_charts" = "可视化资产，一目了然";
+"subscription.benefit_export" = "随时导出备份";
+"subscription.benefit_backup" = "家庭共享（即将上线）";
+"subscription.terms_of_service" = "服务条款";
+"subscription.privacy_policy" = "隐私政策";
+"subscription.philosophy_title" = "不记流水账，只记资产结构";
+"subscription.philosophy_desc" = "停止记录每一笔支出。每周花 2 分钟看一眼净值变化。";
+"subscription.banner_title" = "解锁 Pro — 7 天免费试用";
+"subscription.banner_subtitle" = "无限制追踪你的净资产";
+
+/* Notification */
+"notification.title" = "家财本";
+"notification.body" = "本周资产检视时间——你家财富有变化吗？";
+"notification.reminder" = "记账提醒";
+"notification.enabled" = "已开启";
+"notification.disabled" = "已关闭";
+"notification.select_time" = "选择时间";
+"notification.every_week" = "每周";
+
+/* Delete Confirm */
+"delete_confirm.title" = "删除所有数据？";
+"delete_confirm.message" = "此操作将永久删除所有资产、历史记录和设置，无法撤销。";
+"delete_confirm.confirm" = "删除";
+
+/* Backup */
+"settings.export_failed" = "导出失败，请重试。";
+"settings.import_failed" = "导入失败，文件可能已损坏或格式不正确。";
+
+/* Notification */
+"notification.select_weekday" = "星期";
+
+// MARK: - Guide
+"guide.welcome_to" = "欢迎来到";
+"guide.app_name" = "HomeWorth";
+"guide.tagline" = "每周两分钟，看清家庭净资产";
+"guide.bullet1" = "不记日常开销，只记录家庭资产结构";
+"guide.bullet2" = "不做投资建议，只呈现你拥有的";
+"guide.bullet3" = "数据仅存储在本地，隐私有保障";
+"guide.value_title" = "看清自家的财富全貌";
+"guide.value_desc" = "每周花两分钟，养成资产检视习惯";
+"guide.cta_button" = "2 分钟快速资产体检";
+"guide.skip_button" = "跳过，直接开始追踪";

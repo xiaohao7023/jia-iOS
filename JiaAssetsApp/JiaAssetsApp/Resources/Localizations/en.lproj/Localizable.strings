@@ -1,0 +1,348 @@
+/* 
+  Localizable.strings
+  Jia Assets - English
+*/
+
+// MARK: - Common
+"common.save" = "Save";
+"common.cancel" = "Cancel";
+"common.delete" = "Delete";
+"common.close" = "Close";
+"common.confirm" = "Confirm";
+"common.done" = "Done";
+"common.edit" = "Edit";
+"common.add" = "Add";
+"common.settings" = "Settings";
+"common.next" = "Next";
+"common.skip" = "Skip";
+"common.selected" = "Selected";
+"common.tap_to_select" = "Tap to select";
+"common.start" = "Start";
+"common.loading" = "Loading";
+"common.error" = "Error";
+"common.success" = "Success";
+
+// MARK: - Home
+"home.total_assets" = "Total Assets";
+"home.record_days" = "Recording for %d days";
+"home.record_days_empty" = "Start building wealth";
+"home.local_storage" = "Data stored locally for privacy";
+"home.add_asset" = "+ Update This Week";
+"home.update_asset" = "Update Assets";
+"home.categories" = "Asset Breakdown";
+"home.donate" = "Support Developer";
+"home.no_data" = "No distribution data";
+
+// MARK: - Category
+"category.cash" = "Cash Flow";
+"category.fixed" = "Fixed Assets";
+"category.investment" = "Investments";
+"category.debt" = "Liabilities";
+"category.percentage_format" = "%@ (%d%%)";
+
+// MARK: - Chart
+"chart.trend" = "Trend";
+"chart.composition" = "Composition";
+"chart.all" = "All";
+"chart.no_distribution_data" = "No distribution data";
+"chart.simulated_data" = "Simulated data";
+"chart.now" = "Now";
+"chart.future" = "Future";
+
+// MARK: - Asset
+"asset.name" = "Asset Name";
+"asset.amount" = "Amount";
+"asset.current_amount" = "Current Amount";
+"asset.update_to" = "Update To";
+"asset.notes" = "Notes";
+"asset.add_title" = "Add Asset";
+"asset.edit_title" = "Edit Asset";
+"asset.type" = "Asset Type";
+"asset.subtype" = "Subtype";
+"asset.history" = "History";
+"asset.no_history" = "No history";
+"asset.created" = "Created";
+"asset.updated" = "Updated";
+"asset.updated_at" = "Updated %@";
+"asset.delete_confirm" = "Are you sure you want to delete this asset?";
+"asset.enter_amount" = "Enter amount";
+"asset.enter_name" = "Enter name for reference";
+"asset.unnamed" = "Unnamed Asset";
+"asset.add_first" = "No assets yet. Tap to add";
+
+// MARK: - Settings
+"settings.title" = "Settings";
+"settings.show_amount" = "Show/Hide Amount";
+"settings.show_amount_on" = "Currently visible";
+"settings.show_amount_off" = "Currently hidden";
+"settings.checkup" = "Asset Checkup";
+"settings.checkup_subtitle" = "2-minute family wealth health check";
+"settings.guide" = "Guide";
+"settings.guide_subtitle" = "Rediscover your family wealth";
+"settings.data_management" = "Data Management";
+"settings.export_backup" = "Export Backup";
+"settings.export_backup_subtitle" = "Back up your family's asset records";
+"settings.import_backup" = "Import Backup";
+"settings.import_backup_subtitle" = "Restore from a previous backup";
+"settings.language" = "Language";
+"settings.language_subtitle" = "Select your preferred language";
+"settings.currency" = "Currency";
+"settings.currency_subtitle" = "Select your preferred currency";
+"settings.delete_all_data" = "Delete All Data";
+"settings.delete_all_data_subtitle" = "Permanently remove all local data";
+"settings.privacy_policy" = "Privacy Policy";
+"settings.about" = "About";
+"settings.info" = "Information";
+
+// MARK: - Language
+"language.title" = "Select Language";
+"language.chinese" = "简体中文";
+"language.english" = "English";
+
+// MARK: - Guide
+
+// MARK: - Checkup
+"checkup.title" = "Asset Checkup";
+"checkup.welcome_title" = "2-Minute Wealth Checkup";
+"checkup.welcome_desc" = "No spreadsheets needed. A few quick estimates to understand your family's financial health.";
+"checkup.start" = "Start 2-Min Checkup";
+"checkup.skip" = "Skip & Record Assets";
+"checkup.progress_format" = "%d/%d";
+"checkup.slider_hint" = "Drag to estimate, closer to your real situation";
+"checkup.next" = "Next";
+"checkup.use_local_data" = "Use local data for assessment";
+"checkup.report_title" = "Your Family Wealth Checkup";
+"checkup.current_status" = "Current Status";
+"checkup.asset_structure" = "Asset Structure Estimate";
+"checkup.next_steps" = "Build the Habit";
+"checkup.start_recording" = "Start Tracking My Assets";
+"checkup.view_demo" = "View Example";
+"checkup.subscribe_trial_title" = "Start Tracking — 7 Days Free";
+"checkup.subscribe_trial_subtitle" = "%@ / year";
+"checkup.start_recording_free" = "Start Recording";
+"checkup.total_assets" = "Total Assets";
+"checkup.total_debt" = "Total Debt";
+"checkup.net_assets" = "Net Assets";
+"checkup.debt_ratio" = "Debt Ratio";
+"checkup.bridge_title" = "Now track it in HomeWorth";
+"checkup.bridge_balanced" = "Your net worth is %@%@. Update it weekly to see trends.";
+"checkup.bridge_conservative" = "Your assets are stable. Track weekly to find growth opportunities.";
+"checkup.bridge_growth" = "Keep monitoring your portfolio. Weekly updates help you stay on track.";
+"checkup.bridge_tight" = "Track your cash flow weekly to improve your buffer.";
+"checkup.bridge_pressure" = "Monitor your debt paydown weekly. Track progress as you build wealth.";
+
+// Checkup Questions
+"checkup.question_cash" = "Your liquid assets (cash, money market funds) are approximately?";
+"checkup.question_invest" = "Your investments (stocks, funds, bank products) current value?";
+"checkup.question_fixed" = "Your primary residence current market value?";
+"checkup.question_debt" = "Your outstanding debts (mortgage, car loan, etc.) total?";
+
+// MARK: - Checkup Options
+"checkup_option.fixed_none" = "None or skip for now";
+"checkup_option.fixed_low" = "Under $300K";
+"checkup_option.fixed_mid" = "$300K - $800K";
+"checkup_option.fixed_high" = "Over $800K";
+"checkup_option.debt_none" = "No debt";
+"checkup_option.debt_low" = "Under $50K";
+"checkup_option.debt_mid" = "$50K - $200K";
+"checkup_option.debt_high" = "Over $200K";
+
+// MARK: - Checkup Styles
+"checkup_style.pressure_label" = "Assets Under Pressure";
+"checkup_style.pressure_desc" = "Debt is significantly impacting your overall structure.";
+"checkup_style.tight_label" = "Liquidity is Tight";
+"checkup_style.tight_desc" = "Debt and daily expenses demand higher cash buffer.";
+"checkup_style.conservative_label" = "Conservative Portfolio";
+"checkup_style.conservative_desc" = "Very safe, but capital efficiency could improve.";
+"checkup_style.growth_label" = "Growth-Oriented";
+"checkup_style.growth_desc" = "Good growth potential, but maintain buffer for volatility.";
+"checkup_style.balanced_label" = "Well-Balanced";
+"checkup_style.balanced_desc" = "Overall structure is balanced with good risk resistance.";
+
+// MARK: - Checkup Summary
+"checkup_summary.pressure" = "Your asset foundation is solid, but debt needs immediate attention.";
+"checkup_summary.tight" = "Overall stable, but cash flow is tight with limited buffer for fluctuations.";
+"checkup_summary.conservative" = "You're very safe, but your money isn't working hard enough for you.";
+"checkup_summary.growth" = "You're good at pursuing growth, but keep enough buffer for volatility.";
+"checkup_summary.balanced" = "Your asset structure looks like a mature portfolio.";
+"checkup_summary.balanced_no_invest" = "You're stable. Next step: let your assets grow gradually.";
+
+// MARK: - Checkup Insight
+"checkup_insight.pressure" = "Note: Your debt level is high. Priority should be reducing financial pressure.";
+"checkup_insight.tight" = "Your liquidity is tight. Debt and expenses are squeezing your cash buffer.";
+"checkup_insight.conservative" = "You have strong financial security, but too much cash sits idle.";
+"checkup_insight.growth" = "Your assets have great growth potential. Don't let volatility disrupt your life.";
+"checkup_insight.balanced" = "Congratulations! Your family finances are solid with balanced structure.";
+"checkup_insight.balanced_no_invest" = "Your assets are stable but lack growth. Try starting with small investments.";
+
+// MARK: - Checkup Advice
+"checkup_advice.pressure1" = "Prioritize reducing debt ratio from %@%% to below 40%%.";
+"checkup_advice.pressure2" = "Set aside 6 months of living expenses as cash buffer before new investments.";
+"checkup_advice.pressure3" = "Focus on high-interest debt in the next 3 months to ease cash flow pressure.";
+"checkup_advice.tight1" = "Build up cash reserves to cover 6 months of living expenses.";
+"checkup_advice.tight2" = "Before adding investments, gradually increase cash ratio above 20%%.";
+"checkup_advice.tight3" = "When recording, prioritize cash assets and liabilities.";
+"checkup_advice.conservative1" = "Keep 6-12 months of living expenses, then allocate remaining cash.";
+"checkup_advice.conservative2" = "Over next 3 months, gradually reduce cash ratio from %@%% to 40%%-50%%.";
+"checkup_advice.conservative3" = "Start with low-volatility, easy-to-understand products. No need to rush.";
+"checkup_advice.growth1" = "Investment ratio is at %@%%. Confirm this money is for long-term use.";
+"checkup_advice.growth2" = "Set aside emergency funds separately to avoid market volatility affecting life.";
+"checkup_advice.growth3" = "Focus on checking concentration risk rather than adding more positions.";
+"checkup_advice.balanced1" = "Maintain current structure and build consistent recording habits.";
+"checkup_advice.balanced2" = "Spend 1 minute monthly updating assets to track trends.";
+"checkup_advice.balanced3" = "Adjust based on recorded results over time rather than one-time judgments.";
+
+// MARK: - Subtype - Cash
+"subtype.savings_account" = "Savings Account";
+"subtype.time_deposit" = "Time Deposit";
+"subtype.digital_wallet" = "Digital Wallet";
+"subtype.cash" = "Cash";
+"subtype.credit_card" = "Credit Card";
+"subtype.prepaid" = "Prepaid Account";
+"subtype.receivable" = "Receivables";
+"subtype.other_cash" = "Other";
+
+// MARK: - Subtype - Fixed
+"subtype.primary_home" = "Primary Residence";
+"subtype.investment_property" = "Investment Property";
+"subtype.vehicle" = "Vehicle";
+"subtype.home_equipment" = "Home Equipment";
+"subtype.jewelry" = "Jewelry";
+"subtype.collectibles" = "Collectibles";
+"subtype.production_equipment" = "Production Equipment";
+"subtype.land_rights" = "Land Rights";
+"subtype.other_fixed" = "Other";
+
+// MARK: - Subtype - Investment
+"subtype.stock" = "Stocks";
+"subtype.fund" = "Funds";
+"subtype.bond" = "Bonds";
+"subtype.bank_product" = "Bank Products";
+"subtype.insurance" = "Insurance";
+"subtype.crypto" = "Cryptocurrency";
+"subtype.trust" = "Trust Products";
+"subtype.private_equity" = "Private Equity";
+"subtype.precious_metals" = "Precious Metals";
+"subtype.fx" = "Forex";
+"subtype.other_investment" = "Other";
+
+// MARK: - Subtype - Debt
+"subtype.mortgage" = "Mortgage";
+"subtype.car_loan" = "Car Loan";
+"subtype.credit_debt" = "Credit Card Debt";
+"subtype.consumer_loan" = "Consumer Loan";
+"subtype.personal_loan" = "Personal Loan";
+"subtype.other_debt" = "Other";
+
+// MARK: - Unit (English uses K/M/B notation)
+"unit.wan" = "K";
+"unit.yi" = "M";
+"unit.qianwan" = "10M";
+"unit.baiwan" = "1M";
+"unit.shiwan" = "100K";
+"unit.shi_yi" = "1B";
+
+/* Checkup Report Additional */
+"checkup.estimate_tip" = "Results are estimates for structural analysis only";
+"checkup.local_estimate_tip" = "Results based on your current local records";
+
+/* Trend Point Modal */
+"trend.point_title" = "Historical Record";
+"trend.time" = "Time";
+"trend.category" = "Category";
+"trend.amount" = "Amount";
+
+/* About */
+"about.title" = "About";
+"about.app_name" = "WealthKeeper";
+"about.version" = "Version %@";
+"about.developer" = "Developer";
+"about.copyright" = "© 2026 WealthKeeper. All rights reserved.";
+"about.contact" = "Contact Us";
+"about.contact_subtitle" = "Tell us how it feels";
+
+/* Subscription */
+"subscription.title" = "Wealth Habit in 2 Minutes";
+"subscription.header_title" = "WealthKeeper Pro";
+"subscription.header_subtitle" = "No daily logging. Just 2 minutes a week to manage your wealth.";
+"subscription.active_title" = "Pro Active";
+"subscription.active_short" = "Pro Active";
+"subscription.upgrade_short" = "Upgrade to Pro";
+"subscription.in_trial" = "You are currently in the free trial period.";
+"subscription.renews_on" = "Renews on %@";
+"subscription.unable_to_load" = "Unable to load products.";
+"subscription.restore" = "Restore Purchases";
+"subscription.manage" = "Manage Subscription";
+"subscription.manage_hint" = "You can cancel or change your subscription in App Store Settings.";
+"subscription.open_app_store" = "Open App Store";
+"subscription.terms_hint" = "Payment will be charged to your Apple ID account. Subscription automatically renews unless cancelled at least 24 hours before the end of the current period.";
+"subscription.status_active" = "Active";
+"subscription.purchase_success_title" = "Welcome to Pro";
+"subscription.purchase_success_message" = "Your subscription is now active. Enjoy full access!";
+"subscription.restored_title" = "Restored";
+"subscription.restored_message" = "Your purchases have been restored.";
+"settings.subscription" = "Subscription";
+"settings.pro_feature_subtitle" = "Pro feature — Upgrade to unlock";
+"subscription.period_week" = "Weekly";
+"subscription.period_days" = "%d Days";
+"subscription.period_month" = "Monthly";
+"subscription.period_months" = "%d Months";
+"subscription.period_year" = "Yearly";
+"subscription.period_years" = "%d Years";
+"subscription.period_unknown" = "Subscription";
+
+/* Onboarding Subscription Tip */
+"subscription.tip_title" = "Spend 2 mins a week to track your family's wealth";
+"subscription.tip_cta" = "Upgrade to Pro";
+"subscription.tip_dismiss" = "Maybe Later";
+"subscription.trial_hint" = "7-day free trial for yearly plan. Cancel anytime.";
+"subscription.best_value_badge" = "Best Value";
+"subscription.trial7_days" = "7-day free trial";
+"subscription.yearly_desc" = "2 minutes a week. No daily logging. Just check and know where your wealth stands.";
+"subscription.checkup_pro_title" = "Build a Weekly Habit";
+"subscription.checkup_pro_desc" = "Pro members get weekly reminders. Spend 2 minutes updating your assets and build lasting wealth awareness.";
+"subscription.benefits_title" = "Pro Benefits";
+"subscription.benefit_unlimited" = "2 minutes a week — no daily tracking needed";
+"subscription.benefit_reminders" = "Weekly reminders to stay on top of your wealth";
+"subscription.benefit_charts" = "Visualize your net worth at a glance";
+"subscription.benefit_export" = "Export & back up anytime";
+"subscription.benefit_backup" = "Family sharing (coming soon)";
+"subscription.terms_of_service" = "Terms of Service";
+"subscription.privacy_policy" = "Privacy Policy";
+"subscription.philosophy_title" = "Don't track expenses — track your net worth";
+"subscription.philosophy_desc" = "Stop tracking every expense. Start seeing your net worth in 2 minutes a week.";
+"subscription.banner_title" = "Unlock Pro — 7 Days Free";
+"subscription.banner_subtitle" = "Track your net worth without limits";
+
+/* Notification */
+"notification.title" = "Jia Assets";
+"notification.body" = "Time for your weekly wealth check-in — have your assets changed?";
+"notification.reminder" = "Reminder";
+"notification.enabled" = "On";
+"notification.disabled" = "Off";
+"notification.select_time" = "Select Time";
+"notification.every_week" = "Every week";
+
+/* Delete Confirm */
+"delete_confirm.title" = "Delete All Data?";
+"delete_confirm.message" = "This will permanently delete all assets, history, and settings. This action cannot be undone.";
+"delete_confirm.confirm" = "Delete";
+
+/* Backup */
+"settings.export_failed" = "Export failed. Please try again.";
+"settings.import_failed" = "Import failed. The file may be corrupted or invalid.";
+
+/* Notification */
+"notification.select_weekday" = "Weekday";
+
+// MARK: - Guide
+"guide.welcome_to" = "Welcome to";
+"guide.app_name" = "HomeWorth";
+"guide.tagline" = "Your Family Net Worth, in 2 Minutes a Week";
+"guide.bullet1" = "No daily expense tracking. Just your family's asset structure.";
+"guide.bullet2" = "Not investment advice — just a clear picture of what you own.";
+"guide.bullet3" = "Your data stays on your device, always private.";
+"guide.value_title" = "See your family's wealth clearly.";
+"guide.value_desc" = "A 2-minute weekly ritual to stay on top of your net worth.";
+"guide.cta_button" = "2-Min Wealth Checkup";
+"guide.skip_button" = "Skip & Start Tracking";
