@@ -1,0 +1,23 @@
+# Xcode
+*.xcuserstate
+*.xcuserdatad
+*.xcworkspace
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods (if any)
+Pods/
+
+# Build
+build/
+DerivedData/
+
+# Misc
+.DS_Store
+*.swp
+*.swo
+*~
